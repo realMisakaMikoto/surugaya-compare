@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01T03:48:17.742Z",
+  "passed": false,
+  "checks": [],
+  "readerTabs": 0,
+  "results": [
+    {
+      "site": "jp",
+      "productId": "120050401",
+      "locale": "ja",
+      "url": "https://www.suruga-ya.jp/product/detail/120050401",
+      "title": "駿河屋 -<中古>「日常」の合唱曲（アニメ）",
+      "heading": "「日常」の合唱曲",
+      "uiLanguage": "ja",
+      "text": "駿河屋 国内・海外価格比較\n更新\n状態\t国内・本店\t海外通販\n新品\t該当する販売なし\t取得できません\n中古\t品切れ\t取得できません\n\n国内・他のショップ ¥740〜 · 状態が異なる場合あり\n\n国内通販を開く\n海外通販を開く\n\n商品価格のみ。送料・手数料・税額調整・カート割引は含みません。\n\n取得時刻 12:47",
+      "jpStatus": "out_of_stock",
+      "intlStatus": "error",
+      "jpTransport": "current_page",
+      "intlTransport": "tab",
+      "sourceSoldOut": true,
+      "sourceMarketJPY": 740
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-01",
+  "environment": "existing normal Chrome profile",
+  "passed": false,
+  "checks": [
+    {
+      "check": "reported_product_live",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/ja/product/120050401",
+      "language": "ja",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "current_page",
+        "jp": "fetch"
+      },
+      "marketJPY": 740,
+      "internationalUsedJPY": 1680
+    },
+    {
+      "check": "forced_refresh_live",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/ja/product/120050401",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "fetch",
+        "jp": "fetch"
+      },
+      "marketJPY": 740,
+      "internationalUsedJPY": 1680
+    },
+    {
+      "check": "new_used_and_difference_live",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/en/product/185000556",
+      "language": "en",
+      "status": {
+        "intl": "ok",
+        "jp": "ok"
+      },
+      "transport": {
+        "intl": "current_page",
+        "jp": "fetch"
+      },
+      "prices": [
+        [
+          1320,
+          1848
+        ],
+        [
+          1100,
+          1540
+        ]
+      ],
+      "marketJPY": 290,
+      "differencesJPY": [
+        528,
+        440
+      ]
+    },
+    {
+      "check": "japan_soldout_and_marketplace_live",
+      "passed": true,
+      "url": "https://www.suruga-ya.jp/product/detail/120050401",
+      "language": "ja",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "fetch",
+        "jp": "current_page"
+      },
+      "prices": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          1680
+        ]
+      ],
+      "marketJPY": 740,
+      "verdicts": []
+    },
+    {
+      "check": "bidirectional_new_used_live",
+      "passed": true,
+      "url": "https://www.suruga-ya.jp/product/detail/185000556",
+      "language": "ja",
+      "status": {
+        "intl": "ok",
+        "jp": "ok"
+      },
+      "transport": {
+        "intl": "open_page",
+        "jp": "current_page"
+      },
+      "prices": [
+        [
+          1320,
+          1848
+        ],
+        [
+          1100,
+          1540
+        ]
+      ],
+      "marketJPY": 290,
+      "differencesJPY": [
+        528,
+        440
+      ]
+    },
+    {
+      "check": "locale_live_en",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/en/product/120050401",
+      "language": "en",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "current_page",
+        "jp": "fetch"
+      },
+      "prices": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          1680
+        ]
+      ],
+      "marketJPY": 740,
+      "verdicts": []
+    },
+    {
+      "check": "locale_live_ja",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/ja/product/120050401",
+      "language": "ja",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "current_page",
+        "jp": "fetch"
+      },
+      "prices": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          1680
+        ]
+      ],
+      "marketJPY": 740,
+      "verdicts": []
+    },
+    {
+      "check": "locale_live_zh-hans",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/zh-hans/product/120050401",
+      "language": "zh-hans",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "current_page",
+        "jp": "fetch"
+      },
+      "prices": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          1680
+        ]
+      ],
+      "marketJPY": 740,
+      "verdicts": []
+    },
+    {
+      "check": "locale_live_zh-hant",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/zh-hant/product/120050401",
+      "language": "zh-hant",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "current_page",
+        "jp": "fetch"
+      },
+      "prices": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          1680
+        ]
+      ],
+      "marketJPY": 740,
+      "verdicts": []
+    },
+    {
+      "check": "locale_live_es",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/es/product/120050401",
+      "language": "es",
+      "status": {
+        "intl": "ok",
+        "jp": "out_of_stock"
+      },
+      "transport": {
+        "intl": "current_page",
+        "jp": "fetch"
+      },
+      "prices": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          1680
+        ]
+      ],
+      "marketJPY": 740,
+      "verdicts": []
+    },
+    {
+      "check": "japan_search_list_live",
+      "passed": true,
+      "url": "https://www.suruga-ya.jp/search?category=&search_word=ONE%20PIECE%20COLOR%20WALK%201",
+      "totalWidgets": 17,
+      "validatedCards": 4,
+      "pendingOffscreen": 9,
+      "pricesJPY": [
+        [
+          1320,
+          1848,
+          1100,
+          1540
+        ],
+        [
+          5980,
+          8372
+        ],
+        [
+          6280,
+          8792
+        ],
+        [
+          9000,
+          12600
+        ]
+      ],
+      "transport": [
+        {
+          "jp": "fetch",
+          "intl": "session_fetch"
+        },
+        {
+          "jp": "fetch",
+          "intl": "session_fetch"
+        },
+        {
+          "jp": "fetch",
+          "intl": "fetch"
+        },
+        {
+          "jp": "fetch",
+          "intl": "fetch"
+        }
+      ]
+    },
+    {
+      "check": "international_search_list_live",
+      "passed": true,
+      "url": "https://www.suruga-ya.com/ja/products?keyword=ONE%20PIECE%20COLOR%20WALK%201&btn_search=",
+      "totalWidgets": 8,
+      "validatedVisibleCards": 4,
+      "pendingOffscreen": 4,
+      "nativeJPY": [
+        [
+          3780
+        ],
+        [
+          3780
+        ],
+        [
+          3780
+        ],
+        [
+          1540,
+          1848
+        ]
+      ],
+      "quoteRowsJPY": [
+        [
+          2700,
+          3780
+        ],
+        [
+          2700,
+          3780
+        ],
+        [
+          2700,
+          3780
+        ],
+        [
+          1320,
+          1848,
+          1100,
+          1540
+        ]
+      ],
+      "merchantPricesMatched": true
+    }
+  ],
+  "pending": [
+    "Portuguese live automated recheck after repair was not recorded"
+  ],
+  "blocker": "Automated session ended before Portuguese live recheck; user subsequently accepted manually.",
+  "manualAcceptance": {
+    "accepted": true,
+    "date": "2026-12-02",
+    "reportedBy": "user"
+  }
+}

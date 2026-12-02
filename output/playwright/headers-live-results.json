@@ -1,0 +1,74 @@
+[
+  {
+    "site": "jp",
+    "mode": "default",
+    "url": "https://www.suruga-ya.jp/product/detail/120050401",
+    "status": 403
+  },
+  {
+    "site": "jp",
+    "mode": "chrome_ua",
+    "url": "https://www.suruga-ya.jp/product/detail/120050401",
+    "status": 200,
+    "title": "駿河屋 -<中古>「日常」の合唱曲（アニメ）",
+    "product": true,
+    "sanitized_fixture": "tests/fixtures/live-jp-120050401.html"
+  },
+  {
+    "site": "jp",
+    "mode": "chrome_html",
+    "url": "https://www.suruga-ya.jp/product/detail/120050401",
+    "status": 200,
+    "title": "駿河屋 -<中古>「日常」の合唱曲（アニメ）",
+    "product": true
+  },
+  {
+    "site": "jp",
+    "mode": "chrome_language",
+    "url": "https://www.suruga-ya.jp/product/detail/120050401",
+    "status": 200,
+    "title": "駿河屋 -<中古>「日常」の合唱曲（アニメ）",
+    "product": true
+  },
+  {
+    "site": "jp",
+    "mode": "chrome_navigation",
+    "url": "https://www.suruga-ya.jp/product/detail/120050401",
+    "status": 200,
+    "title": "駿河屋 -<中古>「日常」の合唱曲（アニメ）",
+    "product": true
+  },
+  {
+    "site": "intl",
+    "mode": "default",
+    "url": "https://www.suruga-ya.com/ja/product/120050401",
+    "status": 403
+  },
+  {
+    "site": "intl",
+    "mode": "chrome_ua",
+    "url": "https://www.suruga-ya.com/ja/product/120050401",
+    "status": 403
+  },
+  {
+    "site": "intl",
+    "mode": "chrome_html",
+    "url": "https://www.suruga-ya.com/ja/product/120050401",
+    "status": 403
+  },
+  {
+    "site": "intl",
+    "mode": "chrome_language",
+    "url": "https://www.suruga-ya.com/ja/product/120050401",
+    "status": 403
+  },
+  {
+    "site": "intl",
+    "mode": "chrome_navigation",
+    "url": "https://www.suruga-ya.com/ja/product/120050401",
+    "status": 200,
+    "title": "アニメ系CD 「日常」の合唱曲 | 音楽ソフト | SURUGA-YA.COM",
+    "product": true,
+    "sanitized_fixture": "tests/fixtures/live-intl-120050401.html"
+  }
+]

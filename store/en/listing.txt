@@ -1,0 +1,14 @@
+Surugaya Price Compare
+
+Compare Surugaya Japan and international item prices. New and used offers stay separate, with marketplace prices shown alongside.
+
+Compare the same item across Japan and the international store, in JPY.
+
+Product pages show new and standard used offers separately, the JPY difference, and links to both stores.
+List cards are checked when they enter the screen. Duplicate items share one request and prices are cached for five minutes.
+If a direct request fails, one inactive background tab reads the product page. It is reused and closes when finished. Activating it hands control to you.
+
+Only matching new or standard used offers are compared. Damaged, incomplete, preorder and unknown conditions have no winner. Other-shop starting prices remain separate.
+Item prices only. Shipping, fees, tax adjustments and cart discounts are excluded.
+
+Independent extension. Not affiliated with or endorsed by Surugaya. Prices can change; confirm on the store before ordering.

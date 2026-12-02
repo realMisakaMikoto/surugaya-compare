@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "name": "Production extension loads and direct fetch is parsed offscreen",
+      "pass": true
+    },
+    {
+      "name": "Interface and quote loading: en",
+      "pass": true
+    },
+    {
+      "name": "Interface and quote loading: ja",
+      "pass": true
+    },
+    {
+      "name": "Interface and quote loading: zh-hans",
+      "pass": true
+    },
+    {
+      "name": "Interface and quote loading: zh-hant",
+      "pass": true
+    },
+    {
+      "name": "Interface and quote loading: es",
+      "pass": true
+    },
+    {
+      "name": "Interface and quote loading: pt-pt",
+      "pass": true
+    },
+    {
+      "name": "Keyboard Refresh preserves focus during loading and after both responses",
+      "pass": true
+    },
+    {
+      "name": "Narrow comparison fits and ordinary cart controls remain functional",
+      "pass": true
+    },
+    {
+      "name": "Visible list cards only, duplicate requests shared, dynamic cards detected",
+      "pass": true
+    },
+    {
+      "name": "A visible tall card queries even while its appended comparison is below the viewport",
+      "pass": true
+    },
+    {
+      "name": "Toolbar pause, resume, cache clear and help links work",
+      "pass": true
+    },
+    {
+      "name": "Failed direct request uses one inactive reader, prevents recursion and closes it",
+      "pass": true
+    },
+    {
+      "name": "A rate limit pauses that host, manual refresh can retry",
+      "pass": true
+    },
+    {
+      "name": "A native extension request sends real Chrome UA and an HTML Accept header",
+      "pass": true
+    },
+    {
+      "name": "The reported 120050401 page shows sold-out self stock and the 740 JPY other-shop option without fallback",
+      "pass": true
+    },
+    {
+      "name": "Existing same-site Chrome session fetch succeeds before any new reader tab",
+      "pass": true
+    },
+    {
+      "name": "Direct requests recover after one browser fallback instead of staying locked to fallback",
+      "pass": true
+    },
+    {
+      "name": "A reader waits for an automatic loading check instead of immediately reporting a blocked page",
+      "pass": true
+    },
+    {
+      "name": "Taking over a reader keeps the tab and initializes the regular comparison automatically",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

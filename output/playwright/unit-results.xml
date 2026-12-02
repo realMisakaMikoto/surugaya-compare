@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="Japan sale prices, purchase and list prices stay separate" time="0.018348" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="International offers: en" time="0.003511" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="International offers: ja" time="0.002448" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="International offers: zh-hans" time="0.001960" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="International offers: zh-hant" time="0.001548" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="International offers: es" time="0.001193" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="International offers: pt-pt" time="0.001434" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Single offer ignores list price, reference currencies and recommendations" time="0.002223" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Currency option names cannot turn an unknown single offer into a new offer" time="0.002070" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="An out-of-stock recommendation does not label an unreadable main product as sold out" time="0.001326" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Actual sold-out cart outside an empty price group preserves the 740 JPY other-shop option" time="0.006957" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Saved real Japan HTTP response identifies sold-out self stock and the other-shop quote" time="0.002965" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Saved real international HTTP response reads used 1680 JPY rather than the list price" time="0.003387" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Sold out is different from blocked, unlisted and malformed" time="0.005824" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Different conditions and preorders never declare a winner" time="0.002712" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Comparisons use the same condition and direct sale only" time="0.002554" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Identifiers remain complete and seller query strings are removed" time="0.000593" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Portuguese pt-pt redirects remain supported on the canonical pt path" time="0.000968" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Canonical identity mismatches do not produce a quote" time="0.000930" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Cache expires, replaces and evicts oldest entries" time="0.000439" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Queue bounds concurrency and spaces starts for each host" time="0.044534" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="All six message dictionaries have the same complete keys and placeholders" time="0.002045" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\parser.test.cjs"/>
+	<testcase name="Duplicate queries share the same fetch and cache persists normalized data only" time="0.058702" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="A failed direct request creates an inactive reader and rejects recursive queries" time="0.052323" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Activating a reader hands it to the user without closing or navigating it again" time="0.045656" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Closing a reader resolves pending work without repeatedly opening replacement tabs" time="0.015835" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Reader timeouts settle and clean up the owned inactive tab" time="0.077387" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Unexpected navigation relinquishes ownership and never closes that tab" time="0.046752" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Worker restart cleanup: owned" time="0.002832" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Worker restart cleanup: active" time="0.001751" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Worker restart cleanup: navigated" time="0.001537" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Rate limiting blocks automatic requests until explicit refresh" time="2.020983" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Web content cannot change settings or fetch arbitrary targets" time="0.002277" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Popup pause stops queued work and closes the owned inactive reader" time="0.013087" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Legacy failure flags do not permanently skip Chrome requests after an update" time="0.005150" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="A parse failure does not force later products into tab fallback" time="1.008893" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="An already open sold-out product retains other-shop prices without any request or new tab" time="0.005738" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Chrome session fetch is used before opening a reader tab" time="0.003394" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Normal Chrome headers are preserved instead of hard-coding UA or forbidden Sec headers" time="0.000269" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<testcase name="Header rules only match this extension GET requests to supported public product paths" time="0.001883" classname="test" file="C:\Users\csy15\.codex\visualizations\2026\12\01\01a22f4d-b761-7ae0-b646-fa375f59c162\surugaya-compare\tests\runtime.test.cjs"/>
+	<!-- tests 40 -->
+	<!-- suites 0 -->
+	<!-- pass 40 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 5556.5815 -->
+</testsuites>

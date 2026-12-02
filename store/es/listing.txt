@@ -1,0 +1,14 @@
+Comparador de precios Surugaya
+
+Compara precios de Surugaya Japón y la tienda internacional. Separa artículos nuevos y usados y muestra otras tiendas aparte.
+
+Compara el mismo artículo en Japón y la tienda internacional, en yenes.
+
+Las fichas separan ofertas nuevas y usadas normales, muestran la diferencia en yenes y enlazan a ambas tiendas.
+Los artículos se consultan al aparecer en pantalla. Las consultas duplicadas se agrupan y los precios se guardan cinco minutos.
+Si falla la consulta directa, se reutiliza una pestaña inactiva para leer la ficha y se cierra al terminar. Si la activas, la extensión deja de controlarla.
+
+Solo se comparan artículos nuevos o usados normales equivalentes. No se declara un ganador para artículos dañados, incompletos, reservas o estado desconocido. Los precios de otras tiendas van aparte.
+Solo precio del artículo. No incluye envío, comisiones, ajustes fiscales ni descuentos del carrito.
+
+Extensión independiente y no oficial, sin afiliación ni aprobación de Surugaya. Los precios pueden cambiar; confírmalos en la tienda antes de comprar.

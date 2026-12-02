@@ -1,0 +1,61 @@
+{
+  "version": "0.1.1",
+  "manifest": 3,
+  "extensionFileCount": 32,
+  "permissions": [
+    "storage",
+    "offscreen",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "locales": [
+    "en",
+    "ja",
+    "zh-hans",
+    "zh-hant",
+    "es",
+    "pt-pt"
+  ],
+  "checks": {
+    "javascriptSyntax": true,
+    "executableAscii": true,
+    "icons": true,
+    "locales": true,
+    "storeScreenshotSizes": true,
+    "zipManifestAtRoot": true,
+    "noDevelopmentDependenciesInExtension": true
+  },
+  "artifacts": [
+    {
+      "file": "surugaya-compare-0.1.1.zip",
+      "bytes": 43437,
+      "sha256": "ab2e49ef22e4a41c3dd0cbd00be2a768cdcd493e04d2fc34f59efaa361da8669"
+    },
+    {
+      "file": "surugaya-compare-source-0.1.1.zip",
+      "bytes": 608064,
+      "sha256": "7bbb91379399fcd324863b7adb1a6fe8d38afec884b7248df19921fe0f1956b7"
+    }
+  ],
+  "verification": {
+    "unitTests": {
+      "tests": 40,
+      "failures": 0
+    },
+    "browserTests": {
+      "tests": 20,
+      "passed": true
+    },
+    "strictLive": {
+      "passed": false,
+      "checksCompleted": 0
+    },
+    "manualAcceptance": {
+      "accepted": true,
+      "date": "2026-12-02",
+      "timeZone": "Asia/Tokyo",
+      "version": "0.1.1",
+      "reportedBy": "user",
+      "note": "User confirmed manual acceptance and requested GitHub publication. This is a manual confirmation, not an automated test result."
+    }
+  }
+}

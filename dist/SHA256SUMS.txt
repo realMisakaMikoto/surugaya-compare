@@ -1,0 +1,2 @@
+ab2e49ef22e4a41c3dd0cbd00be2a768cdcd493e04d2fc34f59efaa361da8669  surugaya-compare-0.1.1.zip
+7bbb91379399fcd324863b7adb1a6fe8d38afec884b7248df19921fe0f1956b7  surugaya-compare-source-0.1.1.zip
